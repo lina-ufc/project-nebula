@@ -86,7 +86,7 @@ Clipping only hides points. It deletes nothing, and clipped points cannot be
 selected. Every box change is an undo step. Saved boxes are not on the undo
 stack.
 
-Fine align (ICP) uses the cloud box only, through its **Use clip box** option.
+Fine align (ICP) uses the cloud box only, through its **Use the clip box of *cloud*** option.
 
 The clip box does not limit export: exported files contain all points of the
 exported classes, whatever is clipped. To leave points out of an export,

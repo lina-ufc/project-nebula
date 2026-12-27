@@ -14,7 +14,7 @@ The window has six parts:
 6. **Status line** at the bottom.
 
 With no cloud open, the viewport shows a welcome card: drop scans on it, or
-use **Open cloud…** or **Open scene…**.
+use **Open cloud…**, **Open .octree folder…** or **Open scene…**.
 
 ## Menu bar
 
