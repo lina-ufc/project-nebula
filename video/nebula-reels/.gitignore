@@ -3,7 +3,8 @@ public/*
 !public/fonts/
 !public/logos/
 !public/lina/
-# data/ includes start.json: it holds the site's UTM coordinates and the repository is public.
+!public/data.json
+# data/ holds the site's UTM coordinates (start.json, registration.json, the octree) and the repository is public.
 data/*
 engine/target/
 renders/

@@ -4,7 +4,7 @@ Este guia é para um agente (ou pessoa) que vai continuar o vídeo sem ter acomp
 
 > **Filme final:** não é o desta pasta. É `video/nebula-reels/output/final.mp4` (2 min 22 s, com a Almofala real); veja `video/nebula-reels/PLAN.md`. Este guia descreve a versão em Python (v5); os tempos e arquivos abaixo são dela.
 
-> **Fora deste repositório:** os arquivos grandes (nuvens `.npz` e `.laz`, vídeos). Estão no Google Drive do autor, na pasta **`Nebula - vídeo e modelo de Almofala`**, em Meu Drive; o `.npz` é gerado pelo código. Veja `HANDOFF.md` para localizar a pasta e retomar o trabalho. Os logos em `logos/` pertencem às instituições e não são cobertos pela licença do projeto. As fontes mantêm as licenças próprias, em `fonts/`.
+> **Fora deste repositório:** os arquivos grandes (nuvens `.npz` e `.laz`, vídeos). Ficam com o autor; o local está nas instruções locais, fora do Git, em Meu Drive; o `.npz` é gerado pelo código. Veja `HANDOFF.md` para localizar a pasta e retomar o trabalho. Os logos em `logos/` pertencem às instituições e não são cobertos pela licença do projeto. As fontes mantêm as licenças próprias, em `fonts/`.
 
 ## 1. O que é
 

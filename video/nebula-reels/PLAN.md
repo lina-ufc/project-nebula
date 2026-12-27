@@ -93,9 +93,10 @@ Atelier route of `video-studio` (`make-video` skill).
 | `nebula-three-atelier/three/` | three.js r188, with its licence |
 | `engine/` | Nebula's registration of the drone survey to the SLAM survey, with rescale. Needs `data/photo.octree` and `data/start.json` |
 | `prepare.py`, then `pair.py` | Merge the two surveys, have Nebula compute the octree, pack `cloud.bin`; then pair the spiral's dots with the symbol's discs. Run in this folder with the `.venv` of `docs/design/video` |
-| `render.py` | Renders `output/final.mp4` and `output/final-phone.mp4`. Run in the skill's shell setup. A full render takes about 205 s; the earlier processor renderer took about 16 min (measured on the 138 s third version) |
+| `narrate.py` | Fits the film to `assets/narracao/original.wav`: writes the mix `assets/narrado.wav` and `tempo.json`, the film time of each frame. Run before `render.py` |
+| `render.py` | Renders `output/<name>.mp4` and `output/<name>-phone.mp4` (`final` without a name). Run in the skill's shell setup. A full render takes about 205 s; the earlier processor renderer took about 16 min (measured on the 138 s third version) |
 
-`public/fonts/`, `public/logos/` and `public/lina/` are original files and belong in git. In `public/`, `prepare.py` generates `cloud.bin` (204 MB) and `data.json` (`pair.py` adds to it); they stay out of git, as do `data/`, `assets/`, `captures/`, `renders/` and `output/`. `data/start.json` is also kept out because it holds the site's coordinates and the repository is public: keep your own copy, as the steps below need it.
+`public/fonts/`, `public/logos/` and `public/lina/` are original files and belong in git. In `public/`, `prepare.py` generates `cloud.bin` (204 MB, out of git) and `data.json` (in git; `pair.py` adds to it). Also out of git: `data/`, `assets/`, `captures/`, `renders/` and `output/`. `data/start.json` is also kept out because it holds the site's coordinates and the repository is public: keep your own copy, as the steps below need it.
 
 To rebuild the cloud from the surveys:
 
