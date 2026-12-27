@@ -7,8 +7,8 @@ authors:
     family-names: Moreira
     orcid: "https://orcid.org/0000-0001-8968-5533"
     affiliation: "LInA, Institute of Architecture and Urbanism and Design, Federal University of Ceará"
-repository-code: "https://github.com/eugeniomoreira-iaud/project-nebula"
-url: "https://eugeniomoreira-iaud.github.io/project-nebula/"
+repository-code: "https://github.com/lina-ufc/project-nebula"
+url: "https://lina-ufc.github.io/project-nebula/"
 abstract: >-
   Nebula is an out-of-core point cloud viewer and toolkit that stores clouds
   on disk as a multi-resolution octree and streams them to the GPU on demand,

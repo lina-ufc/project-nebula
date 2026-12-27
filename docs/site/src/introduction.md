@@ -13,11 +13,11 @@ three complete workflows.
 ## Licence and citation
 
 Nebula is free software under the
-[GNU Affero General Public License 3.0 or later](https://github.com/eugeniomoreira-iaud/project-nebula/blob/main/LICENSE).
+[GNU Affero General Public License 3.0 or later](https://github.com/lina-ufc/project-nebula/blob/main/LICENSE).
 Modified versions that you distribute, or offer over a network, must stay open
 under the same licence and keep the `NOTICE` file with its attribution and
 reference. If you use Nebula in research or published work, please cite it as described in
-[CITATION.cff](https://github.com/eugeniomoreira-iaud/project-nebula/blob/main/CITATION.cff).
+[CITATION.cff](https://github.com/lina-ufc/project-nebula/blob/main/CITATION.cff).
 
 ## How Nebula handles large clouds
 

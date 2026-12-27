@@ -8,7 +8,7 @@ Este guia é para um agente (ou pessoa) que vai continuar o vídeo sem ter acomp
 
 ## 1. O que é
 
-- **Produto:** Reels promocional e explicativo do **Nebula**, software de nuvem de pontos de Eugênio Moreira (repositório `eugeniomoreira-iaud/project-nebula`).
+- **Produto:** Reels promocional e explicativo do **Nebula**, software de nuvem de pontos de Eugênio Moreira (repositório `lina-ufc/project-nebula`).
 - **Formato:** 1080 × 1920, 30 quadros por segundo, H.264. Duração da v5: cerca de 2 min 18 s.
 - **Método:** tudo é desenhado por código (Python, C e ffmpeg). Não há editor de vídeo, banco de imagens nem IA generativa de imagem.
 - **Storyboard:** artefato "Nebula: storyboard do vídeo", https://claude.ai/artifact/P4BHiNukGhJVWLuhq881QN (privado; página Reels com 24 quadros e página "Versões: estudo" com as três propostas estudadas para o quadro 18).

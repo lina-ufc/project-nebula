@@ -7,7 +7,7 @@ use std::{fs, io};
 use eframe::egui;
 
 /// GitHub `owner/name`; changes with the repo rename (round 15 Task 7).
-const REPO: &str = "eugeniomoreira-iaud/project-nebula";
+const REPO: &str = "lina-ufc/project-nebula";
 
 #[derive(Debug, PartialEq)]
 pub(crate) struct Answer {

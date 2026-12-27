@@ -2,7 +2,7 @@ Nebula
 Copyright 2026 Eugênio Moreira
 LInA, Laboratory of Information Modeling: Art.Architecture.Environment,
 Federal University of Ceará (UFC), Brazil
-https://github.com/eugeniomoreira-iaud/project-nebula
+https://github.com/lina-ufc/project-nebula
 
 Developed by Eugênio Moreira at LInA (UFC) within the DocumentaCE project.
 
@@ -24,7 +24,7 @@ Reference:
 
    Moreira, E. (2026). Nebula: an out-of-core point cloud viewer and toolkit
    for cultural heritage documentation. LInA, Federal University of Ceará.
-   https://github.com/eugeniomoreira-iaud/project-nebula
+   https://github.com/lina-ufc/project-nebula
 
 If you use Nebula in research or in published work, please cite it as
 described in CITATION.cff.

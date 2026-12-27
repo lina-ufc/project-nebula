@@ -20,7 +20,7 @@ Modeling: Art.Architecture.Environment](https://lina-ufc.com) of the Federal
 University of Ceará (UFC), Brazil, developed by Prof. Eugênio Moreira within,
 and funded by, the DocumentaCE project.
 
-Documentation: <https://eugeniomoreira-iaud.github.io/project-nebula/>
+Documentation: <https://lina-ufc.github.io/project-nebula/>
 
 ## Research context
 
@@ -162,7 +162,7 @@ If you use Nebula in research or published work, please cite it. GitHub's
 
 > Moreira, E. (2026). *Nebula: an out-of-core point cloud viewer and toolkit
 > for cultural heritage documentation* (Version 0.6.7) [Computer software].
-> LInA, Federal University of Ceará. https://github.com/eugeniomoreira-iaud/project-nebula
+> LInA, Federal University of Ceará. https://github.com/lina-ufc/project-nebula
 
 ## Author
 

@@ -4840,7 +4840,7 @@ mod tests {
     fn notice_shows_tag_and_link() {
         use egui_kittest::kittest::Queryable;
         let mut harness = app_harness();
-        let json = r#"{"tag_name":"v9.0.0","html_url":"https://github.com/eugeniomoreira-iaud/project-nebula/releases/tag/v9.0.0"}"#;
+        let json = r#"{"tag_name":"v9.0.0","html_url":"https://github.com/lina-ufc/project-nebula/releases/tag/v9.0.0"}"#;
         harness.state_mut().update_check.notice = Some(crate::update::read(json, "0.6.6").unwrap());
         harness.run();
         harness.get_by_label("Nebula v9.0.0 is available ·");
