@@ -4,7 +4,30 @@ LInA, Laboratory of Information Modeling: Art.Architecture.Environment,
 Federal University of Ceará (UFC), Brazil
 https://github.com/eugeniomoreira-iaud/project-nebula
 
-This product includes software developed by Eugênio Moreira at LInA (UFC)
-within the DocumentaCE project.
-If you use Nebula or any part of its code in research or in published work,
-please cite it as described in CITATION.cff.
+Developed by Eugênio Moreira at LInA (UFC) within the DocumentaCE project.
+
+Nebula is free software: you can redistribute it and/or modify it under the
+terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. It comes without any warranty. See the LICENSE file.
+
+Additional terms under section 7 of the GNU Affero General Public License
+
+1. Section 7(b): every copy, modified version and work based on Nebula or on
+   any part of it must preserve this NOTICE file, including the author
+   attribution above and the reference below. If the work displays legal
+   notices to its users, those notices must show the reference too.
+2. Section 7(c): modified versions must be marked as modified, must say that
+   they are based on Nebula, and must not be presented as the original.
+
+Reference:
+
+   Moreira, E. (2026). Nebula: an out-of-core point cloud viewer and toolkit
+   for cultural heritage documentation. LInA, Federal University of Ceará.
+   https://github.com/eugeniomoreira-iaud/project-nebula
+
+If you use Nebula in research or in published work, please cite it as
+described in CITATION.cff.
+
+Outside code, fonts and icons keep their own licences: see
+THIRD-PARTY-LICENSES.txt.

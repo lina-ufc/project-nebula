@@ -195,10 +195,17 @@ SECULT-CE and FUNCAP.
 
 ## License
 
-[Apache License 2.0](LICENSE). You may use, change and sell the code. If you
-redistribute it, or a modified version, keep the attribution in [NOTICE](NOTICE).
-Citing the work is a request, not a licence term.
+[GNU Affero General Public License 3.0 or later](LICENSE), with the additional
+terms in [NOTICE](NOTICE). You may use, change and sell Nebula. If you
+distribute a modified version, or let people use one over a network, you must
+offer its source code under the same licence, mark it as modified and keep the
+attribution and the reference in `NOTICE`.
 
-## Third-party fonts
+If you use Nebula in research or published work, please cite it as described in
+[CITATION.cff](CITATION.cff). This is a request, not a licence term.
+
+## Third-party code, fonts and icons
+
+[THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) credits the outside code, fonts, icons and published methods in the app, with their licence texts. After a dependency change, run `python scripts/third-party-licenses.py`.
 
 The app bundles Inter and JetBrains Mono (SIL Open Font License 1.1) and Roboto Slab (Apache License 2.0). Font files and their licence texts live in `crates/nebula-app/assets/fonts/`. Fonts are static instances of the upstream variable fonts; Inter's private-use character mappings are removed.

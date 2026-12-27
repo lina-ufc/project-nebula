@@ -282,7 +282,7 @@ Os arquivos se carregam pela leitura do texto: `film4.py` lê `film3.py`, que l�
 
 Conferidos no repositório em 23/12/2026, na versão 0.6.7. Confira de novo antes de publicar.
 
-- Licença Apache 2.0. Aceita relatos de problemas, mas não contribuições de código.
+- Licença AGPL 3.0 ou posterior. Aceita relatos de problemas, mas não contribuições de código.
 - Abre LAS, LAZ, E57 e PLY. Guarda a nuvem em blocos no disco e carrega por nível de detalhe.
 - Registro por pares e ICP, georreferência, classificação, seções, M3C2, ortofoto.
 - Render com sol, sombra, raio X e ilustração; vistas e trajeto de câmera exportados em imagem ou vídeo.

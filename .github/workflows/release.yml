@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir -p dist
           cd target/release
-          7z a "../../dist/nebula-$VERSION-x86_64-pc-windows-msvc.zip" nebula-app.exe ../../LICENSE ../../NOTICE ../../crates/nebula-app/assets/fonts/OFL-*.txt ../../crates/nebula-app/assets/fonts/LICENSE-*.txt
+          7z a "../../dist/nebula-$VERSION-x86_64-pc-windows-msvc.zip" nebula-app.exe ../../LICENSE ../../NOTICE ../../THIRD-PARTY-LICENSES.txt ../../crates/nebula-app/assets/fonts/OFL-*.txt ../../crates/nebula-app/assets/fonts/LICENSE-*.txt
           7z l "../../dist/nebula-$VERSION-x86_64-pc-windows-msvc.zip"
       - name: Installer
         shell: pwsh
@@ -74,7 +74,7 @@ jobs:
           sed "s/@VERSION@/$VERSION/g" packaging/macos/Info.plist > "$app/Contents/Info.plist"
           # Ad-hoc signature only (no Developer ID): Apple Silicon refuses unsigned code.
           codesign --force --deep --sign - "$app"
-          cp LICENSE NOTICE crates/nebula-app/assets/fonts/OFL-*.txt crates/nebula-app/assets/fonts/LICENSE-*.txt staging/
+          cp LICENSE NOTICE THIRD-PARTY-LICENSES.txt crates/nebula-app/assets/fonts/OFL-*.txt crates/nebula-app/assets/fonts/LICENSE-*.txt staging/
           ln -s /Applications staging/Applications
           ls -l staging
           hdiutil create -volname Nebula -srcfolder staging -format UDZO \

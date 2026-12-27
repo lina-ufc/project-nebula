@@ -86,6 +86,7 @@ All technical requirements, task ordering, checkboxes, verification commands, ex
 - Gate, also run by CI (`.github/workflows/ci.yml`):
   `cargo fmt --all --check && cargo clippy --workspace --all-targets -- -D warnings && cargo test --workspace`
 - Real-app check: `cargo run -p nebula-app -- --open <octree> [--open <octree>] --screenshot .shots/x.png [--screenshot-after 8]` saves the GPU-rendered window (1600x1000) and exits. If no frame reaches the screen within 60 s it exits 2 (seen in a disconnected remote-desktop session); it likely needs a connected desktop session. `.shots/` is ignored.
+- Licence: AGPL-3.0-or-later plus the terms in `NOTICE`. When you add or adapt an outside function, shader, algorithm, font, icon or dependency, check that its licence is compatible, credit the source in a comment beside the code, and update `THIRD-PARTY-LICENSES.txt` if needed in the same commit: edit `scripts/third-party-credits.txt`, then run `python scripts/third-party-licenses.py`. Never edit the generated file by hand.
 - GPU and fixture tests are `#[ignore]`d. Run them locally with `cargo test --workspace -- --ignored` when touching rendering or format code.
 
 ## 8. Specs, Plans, and Progress

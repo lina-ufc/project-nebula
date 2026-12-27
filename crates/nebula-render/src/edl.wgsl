@@ -1,5 +1,9 @@
 // Eye-dome lighting (Potree): darkens pixels that sit behind their neighbours
 // and outlines point silhouettes against the background.
+//
+// Adapted from Potree's edl.fs, Copyright (c) 2011-2020 Markus Schütz
+// (BSD-2-Clause), itself adapted from Christian Boucheny's EDL shader in
+// CloudCompare (qEDL, GPL-2.0-or-later). See THIRD-PARTY-LICENSES.txt.
 
 struct EdlUniforms {
     strength: f32,
