@@ -1,4 +1,4 @@
-// One cloud, one camera: every scene changes the same points. Times are seconds from the start of the video.
+// One cloud, one camera: every scene changes the same points. Times are film time in seconds, which tempo.json gives for each frame of the video.
 import React from 'react';
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from 'remotion';
 import { draw, H, project, W } from './cloud';
@@ -8,9 +8,11 @@ import type { RGB } from './theme';
 import { Ground, Paint, useAssets } from './parts';
 import type { Assets } from './parts';
 import { clamp, during, IN, IO, keys, land, mix, OUT, smooth, SOFT, V } from './motion';
+import TEMPO from './tempo.json';
 
-export const LENGTH = 4098; // frames, 136.6 s
-/** The camera flight lasts HOLD seconds longer than in the other scenes' clock, which waits at REST. real: seconds of the video. */
+/** The film time of each frame of the video: narrate.py stretches the film to fit the narration. */
+export const LENGTH = TEMPO.length;
+/** The camera flight lasts HOLD seconds longer than in the other scenes' clock, which waits at REST. real: film time in seconds. */
 const REST = 99.45, HOLD = 4;
 /** After the list of functions the clock jumps over SKIP seconds, where a screen recording was planned. */
 const LISTED = 105.3, SKIP = 6.3;
@@ -434,8 +436,9 @@ const SPREAD: { a: number; b: number; pad: Pad; at: V3 | null; over?: boolean }[
 const TOP = 620;
 const edges = (t: number) => [keys(t, W, [[90.5, 91.5, 0], [92.9, 93.5, W / 3], [94, 94.5, W]]), keys(t, W, [[91.7, 92.6, 0], [92.9, 93.5, (W * 2) / 3], [94, 94.5, W]])];
 
+/** at: seconds of the video. */
 export const Film: React.FC<{ at?: number }> = ({ at }) => {
-  const frame = useCurrentFrame(), assets = useAssets(), real = at ?? frame / 30, t = clock(real);
+  const frame = useCurrentFrame(), assets = useAssets(), real = TEMPO[clamp(at === undefined ? frame : Math.round(at * 30), 0, LENGTH - 1)], t = clock(real);
   if (!assets) return null;
   const { cloud } = assets, cam = camera(t, real), hasCloud = t < 100.2, last = SPREAD.filter((s) => t >= s.a).pop(), done = SPREAD.filter((s) => t >= s.b).pop();
   const pad: Pad = done ? done.pad : 'tt', moving = last && t < last.b ? last : null;

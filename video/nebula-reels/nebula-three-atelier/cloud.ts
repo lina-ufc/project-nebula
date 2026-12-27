@@ -40,7 +40,7 @@ export function project(cam: Cam, p: number[]) {
 // ---------------------------------------------------------------- shaders
 const vec = (c: ArrayLike<number>) => `vec3(${Array.from(c).map((v) => v.toFixed(4)).join()})`;
 const COLORS = Object.entries({ LIGHT: rgb(C.cr), DARK: rgb(C.tt), MID: rgb(C.tf), RED: rgb(C.fe), TEAL: rgb(C.tq), SAND: rgb(C.ar), APRICOT: rgb(C.da), PALE: [196, 186, 160], BONE: [240, 235, 214] }).map(([n, c]) => `const vec3 ${n} = ${vec(c)};`).join('\n');
-const HEAD = `precision highp float; precision highp int;
+const HEAD = `precision highp float; precision highp int; precision highp sampler2D;
 in vec3 position; in vec4 col;
 uniform vec3 lo, step_, sunD, sunR, sunU;
 const float N = 3000.0, CELL = 0.0234;
@@ -293,10 +293,10 @@ function setup(meta: any, buf: ArrayBuffer, ease: Float32Array) {
   const deep = (x: number, y: number, more = {}) => target(x, y, { depthBuffer: true, depthTexture: new THREE.DepthTexture(x, y, THREE.FloatType), ...more });
   const rt = deep(w, h, { type: THREE.HalfFloatType, count: 2 }), sun = deep(3000, 3000), sum = target(w, h, { type: THREE.FloatType, format: THREE.RedFormat }), [f1, f2, f3] = [0, 0, 0].map(() => target(W, H, { type: THREE.FloatType, format: THREE.RGFormat }));
   const tri = new THREE.BufferGeometry(); tri.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3));
-  /** A full picture pass: reads tex, writes to. */
+  /** A full picture pass: reads tex, writes to. Without highp samplers, Vulkan rounds distances to 16 bits. */
   const pass = (code: string) => {
     const own: Record<string, { value: any }> = { a: { value: null }, d: { value: null }, occ: { value: null }, fade: { value: null }, edl: num(), ao: num(), ref: num(), ink: v3(), lens: v3() };
-    const m = new THREE.Mesh(tri, raw('in vec3 position; void main() { gl_Position = vec4(position, 1.0); }', `precision highp float; precision highp int; out vec4 o;\n${code}`, { depthTest: false, depthWrite: false }, own)), s = new THREE.Scene(); m.frustumCulled = false; s.add(m);
+    const m = new THREE.Mesh(tri, raw('in vec3 position; void main() { gl_Position = vec4(position, 1.0); }', `precision highp float; precision highp int; precision highp sampler2D; out vec4 o;\n${code}`, { depthTest: false, depthWrite: false }, own)), s = new THREE.Scene(); m.frustumCulled = false; s.add(m);
     return (to: any, set: Record<string, any>) => { for (const k in set) { if (Array.isArray(set[k])) own[k].value.set(...set[k]); else own[k].value = set[k]; } renderer.setRenderTarget(to); renderer.setClearColor(0, 0); renderer.clear(); renderer.render(s, cam); };
   };
   const passes = { finish: pass(FINISH), xray: pass(XRAY), flatten: pass(FLATTEN), median: pass(MEDIAN), smooth: pass(SMOOTH), occlusion: pass(OCCLUSION), calm: pass(CALM), ink: pass(INK) };
